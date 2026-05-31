@@ -1,0 +1,17 @@
+# 환경 변수 (API 키 포함 — 절대 올리지 말 것)
+.env
+
+# 데이터베이스 (개인 데이터)
+music.db
+
+# Python 캐시
+__pycache__/
+*.pyc
+*.pyo
+
+# 테스트 파일
+test_*.py
+
+# IDE
+.vscode/
+.idea/
